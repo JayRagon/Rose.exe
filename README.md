@@ -25,5 +25,7 @@ This project didn't come from nowhere. I thank:
 - **Bloons TD X** (a simple but fun game made by a small developer)
 - **CarlSagan42** (for the love of puzzles)
 - **Press Continue** (a person who does brutally difficult challenges in games, he showed me that with determination, the seemingly impossible might just be possible, and I wanted to make a game which reflected just that to the person playing with the difficulty scaling)
-- and especially **crackmes.one**, for flavouring this crackme in their own unique ways.
+- and especially **crackmes.one**
+
+for flavouring this crackme in their own unique ways.
 
